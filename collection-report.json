@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-09T07:39:32.705Z",
+  "generatedAt": "2026-11-16T07:39:47.950Z",
   "sources": {
-    "rss": 128,
-    "hot": 170
+    "rss": 136,
+    "hot": 171
   },
   "bili": {
-    "requests": 46,
+    "requests": 56,
     "retries": 0,
     "failures": 0
   },
-  "newItems": 15,
-  "carriedOver": 1,
+  "newItems": 16,
+  "carriedOver": 0,
   "warnings": [],
   "errors": []
 }
